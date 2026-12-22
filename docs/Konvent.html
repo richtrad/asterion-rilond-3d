@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Za kovanou branou • Rilond 845</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7efdf;color:#163637;font:17px/1.53 "Segoe UI",sans-serif}a{color:#8f452d;text-decoration-thickness:1px;text-underline-offset:.2em}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #d39235}header{background:#123639;color:#fff4d9;padding:5.1vw 6vw 3.2vw}header p{max-width:48em;color:#dfede4}nav{display:flex;flex-flow:row wrap;gap:.72rem}nav a{font-size:.92em;color:#ffdf9b;border:1px solid #ddb7717a;padding:.59em 1.1em;border-radius:4px;text-decoration:none}nav a:first-child{background:#f7d888;color:#123639;font-weight:600}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.04;margin:.29em 0;letter-spacing:-.025em}h1{font-size:clamp(48px,6.7vw,107px)}h2{font-size:clamp(34px,4vw,60px)}h3{font-size:clamp(22px,2.1vw,36px)}small,.key{font-size:12px;letter-spacing:.18em;font-weight:700;text-transform:uppercase}main{max-width:1530px;margin:auto;padding:2.6vw 6vw 7vw}section{margin:1.6em 0 3.4em}.show{position:relative;overflow:hidden;background:#d9c9ad;aspect-ratio:1.6;border-radius:5px}.show img{position:absolute;width:100%;display:block;inset:0}.show #now{clip-path:inset(0 0 0 var(--at))}#cursor{position:absolute;left:var(--at);width:3px;top:0;bottom:0;background:#ffedc8;box-shadow:0 0 4px #331e0a}#cursor:after{content:'↔';position:absolute;top:48%;color:#184448;background:#ffedc8;border-radius:100%;width:44px;text-align:center;line-height:44px;left:-20px;font-size:26px}.show input{position:absolute;inset:0;height:100%;margin:0;width:100%;opacity:0;cursor:ew-resize}.show span{font-size:13px;font-weight:600;color:#fff6e2;background:#183839ef;padding:.5em 1.1em;border-radius:4px;position:absolute;top:15px;left:15px}.show span+span{left:auto;right:15px}.tabs{display:flex;flex-wrap:wrap;gap:.39em;margin:1.45em 0 .62em}button{background:none;color:inherit;padding:.59em 1em;font:inherit;font-size:.88em;border-radius:99px;border:1px solid #28525060;cursor:pointer}button[aria-pressed=true]{background:#20555a;color:#fff8df}button:hover{border-color:#9c4a32}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem 1.75rem;margin-top:1.7rem}article img{width:100%;display:block;border-radius:4px;aspect-ratio:1.6}article p{margin: .43em 0 .73em}article small{display:block;color:#a1492e;margin:.98em 0 .52em}section>p{max-width:55em}#desc{margin-top:.92rem}footer{border-top:1px solid #16363745;padding-top:1.2em;font-size:.95em}footer a{margin-right:1.3em}#entry{display:inline-block}article a+a{margin-left:1em}.key{color:#9e4b2d}figcaption{font-size:.87em}figure{margin:0}.show:focus-within{outline:2px solid #a34a15}
+@media(max-width:700px){.row{grid-template-columns:1fr}header{padding-top:2.9rem}main{padding:1.2rem}body{font-size:16px}.show span{top:7px;left:6px;padding:.32em .65em;font-size:11px}.show span+span{right:6px}.show #cursor:after{line-height:32px;width:32px;left:-15px}}
+</style></head>
+<body><header><small>Rilond &nbsp; / &nbsp; 845 k. l. &nbsp; / &nbsp; druhá verze</small><h1>Za kovanou branou</h1>
+<p>Od ediktu Urozeného sněmu uplynulo třiatřicet let. V Konventu zůstaly prázdné žlaby a stojany na zbraně. Na protějším břehu drží posádka Citadely stráž nad Durenem.</p>
+<nav><a href="Po-ctvrtich.html">Po čtvrtích</a><a href="Rilond.html#m99">Projít branou</a><a href="Rilond.html#m128">Na terasu paláce</a><a href="Rilond.html#m153">K přívozu</a><a href="Galerie.html">Galerie</a><a href="index.html#model">O modelu</a></nav></header>
+<main><section><div class="key">01 &nbsp; Srovnání v Blenderu</div><h2>Stejné město, dvě zpracování</h2>
+<p>Vyberte pohled a táhněte svislou čarou. Vlevo zůstává první model, vpravo uvidíte úpravy. Obě zpracování zachycují konec stejného roku.</p>
+<div class="tabs" id="tabs"></div>
+<figure><div style="--at:36%" class="show" id="pair"><img id="old" src="Prameny/Prvni/067.jpg" alt="Dřívější model"><img id="now" src="Pohledy/Blender/067.jpg" alt="Nový model"><i id="cursor"></i><span>První verze</span><span>Druhá verze</span><input aria-label="Poloha dělicí čáry" id="split" type="range" min="0" max="100" step=".1" value="36"></div>
+<figcaption id="desc"></figcaption><a id="entry" href="Rilond.html#m67">Vstoupit do tohoto pohledu →</a></figure></section>
+<section><div class="key">02 &nbsp; Průvodce procházkou</div><h2>Od stájí až na ostrov</h2>
+<p>Na těchto obrázcích vidíte skutečný běh prohlížeče bez ovládacích prvků. Po vstupu na místo přejdete klávesou <strong>O</strong> na další novou zastávku. Odkaz na trasu otevře pěšího průvodce, kterého spustíte tlačítkem <strong>Jít</strong>.</p>
+<div class="row" id="paths"></div></section>
+<section id="rezy"><div class="key">03 &nbsp; Řezy modelem</div><h2>Jak vysoko jsme nad vodou</h2>
+<p>Zvolte místo. Čára řezu vznikla průnikem s trojúhelníky modelu, bez zvětšování výšek. Čísla v kroužcích ukazují průmět výšky očí na rovinu řezu. Původní plán udává měřítko v půdorysu. Výšky jsem odhadl.</p>
+<div class="tabs" id="cuts"><button aria-pressed="true" data-v="Utes">Útes</button><button aria-pressed="false" data-v="Sypka">Sýpka</button><button aria-pressed="false" data-v="Studovna">Knihovna</button></div>
+<figure><a id="zoomprofile" href="Prameny/Utes.svg"><img src="Prameny/Utes.svg" id="sectionview" alt="Řez skálou Citadely od řeky k paláci" style="width:100%;display:block;border:1px solid #977b5538"></a><figcaption id="cutnote"></figcaption></figure>
+<p id="cutlinks"></p></section>
+<section><div class="key">04 &nbsp; Výklad mapy</div><h2>Co o městě víme</h2>
+<div class="row"><article><h3>Návrší Konventu</h3><p>Čísla 19 až 23 původního plánu a popis na stranách 10–11 Písků proroctví dávají polohu náměstí, chrámů, školy a dvou velkých celků. Kresba v původním vydání na straně 8 ukazuje hmotu štítů nad zelení a nepravidelnou hranu zdiva.</p><p>Hlavní dvůr leží mezi stájemi na západě a zbrojnicí na východě. Výrazně zastřešené jižní křídlo jsem přiřadil sýpkám. Toto rozdělení, velikost jednotlivých místností, rozpadlé vazby, zbylé štíty a přístřešek v sutinách jsou návrhem.</p><a href="index.html#model">Soutisk s originálem</a></article>
+<article><h3>Skála a palác</h3><p>Podle stran 7–8 stojí pevnost na příkré skále, má severní bránu a palác ve tvaru L s loubím nad řekou. Půdorys vychází z čísel 1 až 3. Z Rybářky je podle strany 10 vidět na Citadelu. Kresba v původním vydání na straně 5 inspirovala směr pohledu.</p><p>Prameny neurčují geologii skály, výšku nádvoří, profil říms ani podobu zábradlí. Vrstvy v teplých tónech rozvíjejí barevnost pískovce, který kniha jmenuje u zdiva. Volnou hranu terasy mezi baštami jsem navrhl pro výhled nad Duren.</p><a href="index.html#model">Co zbývá dopracovat</a></article></div></section>
+<footer><a href="Rilond.html">Procházka</a><a href="Pesi-mapa.html">Pěší mapa</a><a href="Galerie.html">Obě galerie</a><a href="index.html#model">Ověření</a><a href="https://github.com/richtrad/asterion-rilond-3d/releases/download/v2.0/Rilond-845.blend">Upravitelná scéna</a></footer>
+</main><script>
+const el=s=>document.getElementById(s),id=n=>String(n).padStart(3,"0")
+const cuts={
+ Utes:["Řez od Durenu k paláci v souřadnici y = 1091,73 plánu. Nádvoří leží přibližně 46,7 m nad vodou, zábradlí stojí na vysazené terase. V záběru je vybraný pás délky 184 m.",[[123,"K řece"],[128,"Na terasu"]]],
+ Sypka:["Výřez schodiště v rovině x = 948,84 plánu. Rozdíl horní plochy prvního podlaží a ochozu je ve stavební geometrii 4,93 m. Od výchozího bodu navigace v přízemí vychází výstup na 5,06 m včetně nízké vrstvy podlahy.",[[111,"Pod schody"],[112,"Na ochoz"]]],
+ Studovna:["Řez knihovnou v rovině x = 617,27 plánu. Schody na podestu překonají 3,94 m. Za portálem pokračuje zvýšená podlaha studovny. Prostor pod ní je uzavřený.",[[137,"Do haly"],[138,"Na podestu"],[139,"Do studovny"]]]}
+function cut(name){
+ const [txt,links]=cuts[name]
+ el('zoomprofile').href=el('sectionview').src='Prameny/'+name+'.svg'
+ el('sectionview').alt=txt
+ el('cutnote').textContent=txt+' Klepnutím na řez otevřete kresbu v plné velikosti.'
+ el('cutlinks').innerHTML=links.map(([n,v])=>'<a href="Rilond.html#m'+n+'">'+n+' · '+v+' →</a>').join(' &nbsp; ')
+ for(const b of el('cuts').children)b.setAttribute('aria-pressed',String(b.dataset.v===name))
+}
+for(const b of el('cuts').children)b.onclick=()=>cut(b.dataset.v)
+cut('Utes')
+const views=[
+[67,'Od Rybářky','Místo samostatných výchozů obepíná ostroh souvislá vrstevnatá skála. Na severu do ní přechází stoupající cesta.'],
+[75,'Konvent','Dvůr po odchodu rytířů. V levém křídle se otvírá zbrojnice, na konci dvora stojí sýpka. Sklon pohledu se mírně změnil.'],
+[91,'Nad pevností','Vnější obvod skály sleduje jižní a východní část návrší. Průchod k severní bráně zůstává volný.'],
+[62,'Palác','Nízká balustráda místo vysoké stěny. Kamera se o několik metrů posunula, aby ukázala délku loubí.'],
+[70,'Rytířské náměstí','Na jižní straně přibylo předbraní, dvojice štíhlých věžic a opěráky původní Depozitury.'],
+[50,'Most','Na kamenném mostě stojí koně formanů. Za zábradlím na jižní straně je lešení.']]
+function set(i){
+ const [n,label,t]=views[i];el('old').src='Prameny/Prvni/'+id(n)+'.jpg';el('now').src='Pohledy/Blender/'+id(n)+'.jpg'
+ el('desc').textContent=t;el('entry').href='Rilond.html#m'+n
+ Array.from(el('tabs').children).forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
+}
+views.forEach(([n,label],i)=>{let b=document.createElement('button');b.textContent=label;b.onclick=()=>set(i);el('tabs').append(b)})
+set(0);el('split').oninput=e=>el('pair').style.setProperty('--at',e.target.value+'%')
+const paths=[
+[103,17,'Konvent','Pod porušeným krovem','Od severní koleje přejdete přes cvičiště k řadě stání a stojanům na sedla.'],
+[118,20,'Konvent','Štíty ve zbrojnici','Z podloubí pokračujte mezi dlouhé prázdné stojany. U středových sloupů zůstaly kovadliny.'],
+[111,19,'Konvent','Sýpky a nakládací ochoz','Mezi dřevěnými přepážkami vede cesta k širokým schodům. Po 32 stupních se dostanete ke kladkám.'],
+[146,29,'Noliasovy zahrady','Mezi alejemi','Vyschlá nádrž je uprostřed čtyř zahradních polí. Mezi stromy se otvírá výhled ke koleji.'],
+[145,28,'Rytířské náměstí','Předbraní Depozitury','K opěrákům se dostanete od hostince Pod Zelanem. Vstup do vnitřních prostor zůstává uzavřený.'],
+[123,23,'Citadela','Pod skalním ostrohem','U západní stěny postupujte po břehu k místu, kde řeka omývá skálu.'],
+[125,40,'Citadela','Východní sráz','U jižní suti začíná druhá cesta. Odtud obejdete východní stěnu pevnosti. V říčním ohybu oba úseky v modelu odděluje skála.'],
+[128,24,'Citadela','Za oblouky paláce','Vyjděte z loubí až k balustrádě a podívejte se přes řeku do Ďolíku.'],
+[139,26,'Univerzita','Studovna nad nádvořím','Z čítárny vystoupejte po východních schodech. Za úzkým průchodem jsou pulty s rozevřenými knihami.'],
+[149,30,'Duren','Na mostě u lešení','Přes jižní zábradlí se můžete podívat na práce na obezdívce.'],
+[153,32,'Jezerní ulice','Přívoz k Laboratoři','Na konci mola stiskněte B. Při plavbě se rozhlížejte myší. Po přistání pokračujte mezi věžemi k Laboratoři.'],
+[155,31,'Umělé jezero','Na ostrově','Přístupová cesta od druhého mola vede k Laboratoři. Na ostrově převoz přivoláte stejnou klávesou u mola nebo u zastávky 26.'],
+[167,36,'Konventní čtvrť','Od sedel k sandálům','Na křižovatce řemeslnické čtvrti si prohlédněte stojany se sedly, cvičné meče, skládané látky a obuv.'],
+[171,37,'Ďolík','U lampáře','Pod řadou plachet stojí vetešnický krám a drobný herní stůl.'],
+[173,38,'Zámostí','Po žních','Od úřadu zemských desek dojdete až ke stánkům s obilím a k výmlatu.'],
+[157,33,'Nová citadela','Mezi vozy posádky','Na severním nádvoří se mezi branou a hospodářskými budovami shromažďují vozy a koně.']]
+el('paths').innerHTML=paths.map(([n,t,a,b,c])=>'<article><a href="Rilond.html#m'+n+'"><img loading="lazy" src="Pohledy/Chuze/'+id(n)+'.jpg" alt="'+b+'"></a><small>'+a+' &nbsp; / &nbsp; '+n+'</small><h3>'+b+'</h3><p>'+c+'</p><a href="Rilond.html#m'+n+'">Vstoupit</a><a href="Rilond.html#t'+t+'">Otevřít trasu</a></article>').join('')
+</script></body></html>

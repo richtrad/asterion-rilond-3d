@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#113638">
+<title>Rilond — Asterion, 845 k. l.</title><meta name="description" content="Procházka 3D rekonstrukcí Rilondu podle Písků proroctví. Projděte branou Konventu, vystoupejte do Citadely nebo se převezte přes Umělé jezero.">
+<meta property="og:image" content="https://richtrad.github.io/asterion-rilond-3d/Pohledy/Blender/134.jpg">
+<style>
+*{box-sizing:border-box}html{background:#f8f2e7;color:#162f32;font:16px/1.53 system-ui,sans-serif;scroll-padding-top:1rem}
+body,h1,h2,h3,p,figure{margin:0}a{color:inherit;text-underline-offset:.32em;text-decoration-thickness:1px}a:hover{color:#b55224}a:focus-visible,button:focus-visible{outline:3px solid #eead47;outline-offset:3px}img{display:block;width:100%;height:auto}p+p{margin-top:12px}
+h1,h2,h3,.logo{font:400 2.4rem/1.06 Georgia,'Times New Roman',serif}h1{font-size:clamp(5rem,10vw,11rem);letter-spacing:-.055em;margin:8px 0 22px}h2{font-size:clamp(2rem,4vw,4.2rem);letter-spacing:-.042em;margin:.2em 0 .45em}h3{font-size:clamp(1.45rem,2.4vw,2.3rem);margin:.23em 0 .5em}
+.bound{width:min(90%,1500px);margin:auto}nav,.flex,.buttons{display:flex;align-items:center;gap:14px 26px;flex-wrap:wrap}
+nav{justify-content:space-between;padding:18px 0}nav a{text-decoration:none}nav .logo{font-size:1.55rem;letter-spacing:.04em;display:flex;align-items:center;gap:14px}nav .flex{font-size:.92em}nav .flex a:hover{text-decoration:underline}
+small,.kicker,.tag{font:650 .78rem/1.5 system-ui,sans-serif;letter-spacing:.135em;text-transform:uppercase;color:#92411e}
+header,.night{background:#113638;color:#fff4db}header a:hover,.night a:hover{color:#e8bc78}
+.hero{display:grid;min-height:min(75vh,810px);grid-template-columns:37% 63%;border-block:1px solid #f8e9ba30;position:relative}
+.hero .copy{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(45px,5vw,110px) 2vw clamp(45px,5vw,110px) max(5vw,calc((100vw - 1500px)/2));isolation:isolate;background:linear-gradient(120deg,#143f40,#0c3034)}
+.hero p{font-size:clamp(1.01rem,1.3vw,1.32rem);font-family:Georgia,serif;line-height:1.55;max-width:28em;margin-bottom:26px}
+.scene{position:relative;min-width:0;min-height:320px;background:#a27e56}
+.scene>img{position:absolute;height:100%;object-fit:cover;object-position:49% 56%}.scene figcaption{position:absolute;inset:auto 0 0;padding:92px 5% 25px;display:flex;gap:16px;justify-content:space-between;align-items:end;background:linear-gradient(transparent,#071f26d9)}
+.scene figcaption a{text-decoration:none;line-height:1.2;font-family:Georgia,serif;font-size:clamp(1.15rem,2vw,2rem)}
+.scene figcaption small{display:block;font:600 .68rem system-ui;letter-spacing:.1em;margin-bottom:6px;color:#ffe4a8}
+.scene button{border:1px solid #ffffffe0;color:white;background:#0a2e33a6;font:23px Georgia;width:44px;height:44px;border-radius:50%;cursor:pointer}.scene button:hover{background:#163b3f}
+.scene .flex{gap:6px;flex-wrap:nowrap}
+header .kicker,.night .kicker{color:#efc888}.note{font-size:.85rem;opacity:.82;margin-top:16px}
+.action,.secondary{padding:14px 19px;font-weight:650;text-decoration:none;border-radius:3px;display:inline-block}
+.action{color:#172d2c;background:#f7c877}.action:hover,header .action:hover,.night .action:hover{background:#ffe5a7;color:#142d30}
+.secondary{background:#154246;color:#fff8df}.secondary:hover{background:#872d16;color:white}
+main section{padding:clamp(42px,5vw,84px) 0}
+.intro{display:grid;grid-template-columns:1.36fr 1fr;gap:7%;align-items:center;margin-bottom:18px}
+.intro p{max-width:47em}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 2vw}
+.card>a{display:block;text-decoration:none}.card img{aspect-ratio:1.6;object-fit:cover;margin-bottom:15px;background:#d4be9e}
+.card p,.fine{font-size:.95rem;color:#425657}
+.card .text{max-width:32em}.card h3:after{content:" ↗";font:normal .61em system-ui;color:#a84825}
+.duo{display:grid;grid-template-columns:1.05fr 1fr;gap:6%;align-items:center}
+.duo .buttons{margin-top:24px}.night p{max-width:46em}.night a+span{color:#e6c286}
+table{width:100%;border-collapse:collapse;font-size:.95rem}td{border-bottom:1px solid #baaf9e;padding:9px 14px 9px 0}td:first-child{white-space:nowrap;width:32%}kbd{font:650 .9rem monospace;color:#1b4446}
+#model{border-top:1px solid #bcae92;padding-top:44px}#model p{max-width:54em}
+footer{padding:28px 0}footer .flex{justify-content:space-between;align-items:start;font-size:.9rem}
+@media(min-width:2100px){.hero .copy{padding-left:12%}}
+@media(max-width:1060px){.hero{grid-template-columns:41% 59%}.hero .copy{padding-left:5vw}.hero h1{font-size:clamp(4.5rem,10vw,9rem)}.hero .buttons{gap:16px}.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.bound{width:90%}nav{gap:14px;padding:14px 0}nav .flex{gap:9px 17px;font-size:.86em}.hero,.intro,.duo{display:flex;flex-direction:column;gap:0;align-items:stretch}.scene{order:-1;min-height:0;aspect-ratio:1.6}.scene figcaption{padding:44px 5% 14px}.scene button{width:36px;height:36px;font-size:18px}.hero .copy{padding:27px 5vw 36px}.hero h1{font-size:clamp(4.3rem,15vw,6.6rem);margin:2px 0 12px}.hero p{margin:0 0 20px;max-width:38em}.intro,.duo{gap:21px}.cards{gap:29px 20px}footer .flex{gap:15px}.note{font-size:.78rem}.action,.secondary{padding:12px 15px}}
+@media(max-width:525px){.cards{grid-template-columns:1fr}.scene figcaption a{font-size:1.12rem}.scene figcaption small{font-size:.61rem}.buttons{gap:12px 17px}td{font-size:.88rem}}
+</style></head>
+<body><header><nav class="bound"><a class="logo" href="./index.html"><svg width="35" height="35" viewBox="0 0 40 40" fill="none" stroke="#f4cb89" stroke-width="1.45" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="1"/><path d="M20 1L39 20L20 39L1 20Z M13 32V20Q13 14 20 10Q27 14 27 20V32M9 29H31M9 25H31"/></svg>Asterion</a>
+<div class="flex"><a href="#cesty">Místa</a><a href="Pesi-mapa.html">Pěší mapa</a><a href="Galerie.html">Galerie</a><a href="#ovladani">Ovládání</a><a href="#model">Ke stažení</a></div></nav>
+<div class="hero"><section class="copy"><div class="kicker">Západní dálava &nbsp; / &nbsp; 845 k. l.</div><h1>Rilond</h1>
+<p>Pod skalami Citadely proudí Duren. Na druhém břehu čekají úzké uličky Ďolíku, prázdné stáje rytířů a&nbsp;u&nbsp;jezera přívoz k&nbsp;ostrovní Laboratoři.</p>
+<div class="buttons"><a class="action" href="Rilond.html">Vstoupit do města &nbsp; →</a><a href="Po-ctvrtich.html">Po čtvrtích</a></div>
+<div class="note">3D procházka · 37 MB · WebGL 2<br>Pro volnou chůzi použijte klávesnici a myš.</div></section>
+<figure class="scene"><img id="image" fetchpriority="high" src="Pohledy/Blender/134.jpg" width="1600" height="1000" alt="Palác a opevnění Citadely nad řekou">
+<figcaption><a id="open" href="Rilond.html#m134" aria-live="polite"><small id="counter">01 / 06 &nbsp; · &nbsp; Blender</small><span id="caption">Nad Citadelou ↗</span></a>
+<span class="flex"><button id="back" aria-label="Předchozí pohled">←</button><button id="more" aria-label="Další pohled">→</button></span></figcaption></figure></div>
+</header><main><section class="bound" id="cesty">
+<div class="intro"><div><span class="kicker">Výběr z 40 cest</span><h2>Kam se vydáte?</h2></div><p>Otevřete vybranou trasu a stiskněte <strong>Jít</strong>. Když vás zaujme odbočka, klávesou <strong>W</strong> sejdete z trasy. Všechny snímky v tomto výběru pocházejí přímo z procházky.</p></div>
+<div class="cards">
+<article class="card"><a href="Rilond.html#t17"><img loading="lazy" src="Pohledy/Chuze/103.jpg" alt="Pod otevřeným krovem" width="1440" height="900"><small>Konvent</small><h3>Pod otevřeným krovem</h3></a><p class="text">Od cvičiště projdete ke stáním a stojanům na sedla pod propadlou střechou.</p></article>
+<article class="card"><a href="Rilond.html#t24"><img loading="lazy" src="Pohledy/Chuze/128.jpg" alt="V loubí paláce" width="1440" height="900"><small>Citadela</small><h3>V loubí paláce</h3></a><p class="text">Mezi sloupy vyjdete na terasu. Zastavte se nad srázem a podívejte se přes řeku do Ďolíku.</p></article>
+<article class="card"><a href="Rilond.html#t19"><img loading="lazy" src="Pohledy/Chuze/111.jpg" alt="Do patra sýpky" width="1440" height="900"><small>Konvent</small><h3>Do patra sýpky</h3></a><p class="text">Po třiceti dvou stupních vystoupíte k nakládací kladce.</p></article>
+<article class="card"><a href="Rilond.html#t26"><img loading="lazy" src="Pohledy/Chuze/139.jpg" alt="Za dveřmi čítárny" width="1440" height="900"><small>Univerzita</small><h3>Za dveřmi čítárny</h3></a><p class="text">Z hlavního sálu vede východní schodiště k pultům ve studovně.</p></article>
+<article class="card"><a href="Rilond.html#t36"><img loading="lazy" src="Pohledy/Chuze/169.jpg" alt="Od sedláře k ševci" width="1440" height="900"><small>Řemeslnická čtvrť</small><h3>Od sedláře k ševci</h3></a><p class="text">Pod plachtami stánků najdete sedla, barevné látky, štíty i sandály.</p></article>
+<article class="card"><a href="Rilond.html#t32"><img loading="lazy" src="Pohledy/Chuze/153.jpg" alt="Na přívoz" width="1440" height="900"><small>Umělé jezero</small><h3>Na přívoz</h3></a><p class="text">Od knihovny sejdete k molu. Klávesou B vyplujete k ostrovní Laboratoři.</p></article>
+</div></section>
+<section class="night"><div class="duo bound"><a href="Pesi-mapa.html"><img src="Plan.png" loading="lazy" alt="Půdorysy domů, terén, řeky a ulice modelu Rilondu" width="2200" height="1606"></a>
+<div><div class="kicker">Od mlýnů až k jezeru</div><h2>Rilond z ptačí perspektivy</h2><p>Na pěší mapě se protnou cesty přes oba mosty, tržiště i&nbsp;univerzitní čtvrť. V průvodci můžete porovnat záběry z prohlížeče a Blenderu ze stejného místa.</p><div class="buttons"><a class="action" href="Pesi-mapa.html#t13">Vybrat trasu</a><a href="Rilond.html#m90">Vidět celé město</a><a href="Galerie.html">180 dvojic pohledů</a></div></div></div></section>
+<section class="duo bound" id="ovladani"><div><span class="kicker">První kroky</span><h2>Ve výšce očí</h2>
+<p>Rozhlédněte se tažením myši. Dvojklik zachytí kurzor, klávesa Esc ho pustí. Výška očí při chůzi je 1,69&nbsp;m. Na pomalejším počítači zvolte klávesou K úsporný režim.</p><p>Na telefonu si můžete pohodlně prohlížet <a href="Po-ctvrtich.html">průvodce po třinácti oblastech</a> nebo <a href="Galerie.html">galerii</a>.</p></div>
+<table><tbody><tr><td><kbd>W A S D · Shift</kbd></td><td>Chůze a zrychlení</td></tr><tr><td><kbd>M · T</kbd></td><td>Plán s přenosem a výběr tras</td></tr><tr><td><kbd>F · Home</kbd></td><td>Nadhled a pohled na celek</td></tr><tr><td><kbd>B</kbd></td><td>Převoz u mola na Umělém jezeře</td></tr><tr><td><kbd>L · Z</kbd></td><td>Podvečer a zvuky okolí</td></tr><tr><td><kbd>O · I · H</kbd></td><td>Nová místa, nápověda a skrytí rozhraní</td></tr></tbody></table></section>
+<section class="bound" id="model"><div class="kicker">Rekonstrukce &nbsp; / &nbsp; verze 2</div><h2>Podle Písků proroctví</h2>
+<p>Podkladem je popis Rilondu na s. 7–17, legenda a městský plán v modulu <em>Písky proroctví</em>. Časové zařazení vychází z kroniky na s. 108. Řád byl vypovězen roku 812. Obchodní kolonie z roku 852 a pozdější obléhání do této podoby města nepatří.</p>
+<p>Ulice uvnitř bloků, výšky skal, barvy a vybavení jsou výtvarnou rekonstrukcí. U univerzity dostal přednost podrobnější plánek. Poloha kaple Poutníka zůstává nejistá. Otevřené jsou vybrané interiéry. Orientační mapa vznikla z půdorysů a výšek modelu.</p>
+<p>Blender 4.5 &nbsp; · &nbsp; 5 008 objektů &nbsp; · &nbsp; 11 537 980 trojúhelníků včetně instancí &nbsp; · &nbsp; 167 pěších zastávek &nbsp; · &nbsp; 13 nadhledů.</p>
+<div class="buttons" style="margin-top:25px"><a class="secondary" href="https://github.com/richtrad/asterion-rilond-3d/releases/download/v2.0/Rilond-845.zip">Celá sada pro práci offline ↓</a><a href="https://github.com/richtrad/asterion-rilond-3d/releases/download/v2.0/Rilond-845.blend">Scéna Blenderu ↓</a><a href="https://github.com/richtrad/asterion-rilond-3d">Zdrojové soubory</a></div>
+<p class="fine" style="margin-top:19px">Archiv nejprve rozbalte. Procházku spustí soubor Rilond.html, průvodce otevře index.html. Pro samotnou procházku stačí <a href="Rilond.html" download>stáhnout HTML</a>.</p></section>
+</main><footer class="night"><div class="flex bound"><span>Rilond &nbsp; / &nbsp; Asterion</span><a href="Licence-Three.txt">Three.js a OrbitControls</a></div></footer>
+<script>
+const frames=[[134,'Nad Citadelou'],[103,'Poškozené stáje Konventu'],[128,'Terasa nad řekou'],[111,'Sýpka a nakládací ochoz'],[139,'Studovna nad nádvořím'],[65,'Světlo pod kupolí lázní']]
+let index=0
+function show(v){
+ index=(v+frames.length)%frames.length
+ const [k,label]=frames[index],el=id=>document.getElementById(id)
+ el('image').src='Pohledy/Blender/'+String(k).padStart(3,'0')+'.jpg';el('image').alt=label
+ el('caption').textContent=label+' ↗';el('counter').textContent='0'+(index+1)+' / 06   ·   Blender'
+ el('open').href='Rilond.html#m'+k
+}
+document.getElementById('back').onclick=()=>show(index-1)
+document.getElementById('more').onclick=()=>show(index+1)
+</script></body></html>

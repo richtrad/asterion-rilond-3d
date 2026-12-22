@@ -1,0 +1,9 @@
+Thumbs.db
+.DS_Store
+__pycache__/
+*.blend*
+*.zip
+model/tmp/
+model/Kontrola/
+model/Prameny/
+model/Rilond.html
