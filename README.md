@@ -1,5 +1,9 @@
 # Rilond • Asterion, 845 k. l.
 
+**[Rilond III • vývojová verze s přístavem a 287 přístupnými domy](https://richtrad.github.io/asterion-rilond-3d/ulice/)** · [Přímo na molo](https://richtrad.github.io/asterion-rilond-3d/ulice/Rilond.html#m264) · [Stažení včetně zdrojů](https://github.com/richtrad/asterion-rilond-3d/releases/tag/v3.0-rc.1)
+
+## Stálá verze II
+
 [Spustit procházku](https://richtrad.github.io/asterion-rilond-3d/Rilond.html) · [Průvodce a ukázky](https://richtrad.github.io/asterion-rilond-3d/) · [Galerie](https://richtrad.github.io/asterion-rilond-3d/Galerie.html) · [Pěší mapa](https://richtrad.github.io/asterion-rilond-3d/Pesi-mapa.html)
 
 ![Citadela nad Durenem](docs/Pohledy/Blender/134.jpg)
